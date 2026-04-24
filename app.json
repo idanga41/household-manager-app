@@ -1,4 +1,4 @@
-{
+﻿{
   "expo": {
     "name": "HouseholdManagerApp",
     "slug": "household-manager-app",
@@ -7,13 +7,20 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "plugins": [
+      "expo-notifications",
+      "expo-image-picker"
+    ],
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "היישום משתמש בגישה לתמונות כדי לאפשר לצרף צילום קבלה להוצאה."
+      }
     },
     "android": {
       "adaptiveIcon": {
